@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+}
+body{
+    margin-left: 75px;
+    padding-right: 75px;
+    border: 20px;
+    background-color: rgba(29, 6, 75, 0.961);
+    justify-items:center;
+    margin-top: 12%;
+}
+h1{
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    font-weight: 1500;
+
+}
+p.giv{
+    color: aliceblue;
+}
+article{
+    background-color: white;
+    border: 5px  solid  rgba(13, 129, 11, 0.961);
+    padding: 15px;
+    border-bottom:none ;
+    border-top: none;
+    /* border : ukuran ,solid, warna  */
+}
+
+article *{
+    margin: 5px;
+}
+
+footer{
+    padding: 15px;
+    border: 5px  solid  rgba(13, 129, 11, 0.961);
+    border-top:none ;
+    background-color: gray;
+} 
+header{
+    text-align: center;
+    border: 5px  solid  rgba(13, 129, 11, 0.961);
+    border-bottom: none;
+}
